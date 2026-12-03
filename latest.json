@@ -1,0 +1,13 @@
+{
+  "version": "0.2.14",
+  "windows_version": "0.2.14",
+  "macos_version": "0.2.14",
+  "windows_url": "https://chatelle-downloads.vercel.app/Chatelle-setup.exe",
+  "macos_url": "https://chatelle-downloads.vercel.app/Chatelle.dmg",
+  "download_url": "https://chatelle-downloads.vercel.app/Chatelle-setup.exe",
+  "page_url": "https://chatelle-downloads.vercel.app/",
+  "windows_sha256": "134ea289fdcde8aab9861c93b79fdb9c90ef1b2a39964f70f2913964189b1f70",
+  "macos_sha256": "4f4ccb24b558d4d42b5ef9f784c1a8130c6b5c99394c6822d9ffb134367bb8db",
+  "published_at": "2026-12-05T17:04:17Z",
+  "notes": "fix: AI Reply stops repeating questions and introductions, writes fuller replies, uses general closing questions, and fixes OpenRouter"
+}
